@@ -14,6 +14,11 @@
 | [Mini Multi-Agent](https://github.com/QiJi11/mini-multi-agent) | 零第三方依赖的轻量多 Agent 协作内核（Python 3.12+）：Orchestrator-Worker / Pipeline 拓扑、全量审计消息总线、共享黑板与 fail-closed 重试。 |
 | [Screenshot OCR](https://github.com/QiJi11/screenshot-ocr-demo) | Electron + FastAPI + RapidOCR 离线桌面截图识别工具：支持 PP-OCRv3/v4、自定义 ONNX 模型热切换与 LLM 流式后处理。 |
 
+## 在线演示
+
+- **nuboai 中文文档 RAG 演示与检索诊断**（[nuboai.xyz](https://nuboai.xyz) · [免费 3 文件体检](https://nuboai.xyz/start) · [服务与价格](https://nuboai.xyz/pricing)）：50 份中文制度文档实测，30 题四类评测集抽取式准确率 83.3%、引用忠实度 91.3%（RAGAS faithfulness 口径），超纲问题拒答、不编造。
+- **外贸单证四单交叉核对工作台**（[nuboai.xyz/bl-check/](https://nuboai.xyz/bl-check/)）：海运提单草件（B/L Draft）与箱单发票、托书、东盟 FORM E 自动交叉防错与 ISO 6346 柜号校验。
+
 ## 技术方向
 
 - **Agent 与 LLM 应用**：Agent Harness、Tool Calling、LangGraph 编排、RAG（分块/向量召回/CrossEncoder 重排）、OpenAI-compatible API。
